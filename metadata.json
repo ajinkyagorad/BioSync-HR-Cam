@@ -1,0 +1,7 @@
+{
+  "name": "BioSync: Pulse Interface",
+  "description": "A sci-fi themed real-time remote photoplethysmography (rPPG) application. It analyzes video feeds to extract heart rate signals using channel normalization and spectral analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
